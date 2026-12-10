@@ -1,0 +1,85 @@
+{
+    "alice": {
+        "pin": "1234",
+        "balance": 10000,
+        "transactions": []
+    },
+    "bob": {
+        "pin": "4321",
+        "balance": 500,
+        "transactions": [
+            {
+                "time": "04-12-2026 16:44:18",
+                "type": "Withdraw",
+                "amount": 4500,
+                "balance": 500
+            }
+        ]
+    },
+    "sahil": {
+        "pin": "4681",
+        "balance": 1000000,
+        "transactions": [
+            {
+                "time": "04-12-2026 16:41:36",
+                "type": "Deposit",
+                "amount": 1000000,
+                "balance": 1000000
+            }
+        ]
+    },
+    "raman": {
+        "pin": "1531",
+        "balance": 5000,
+        "transactions": [
+            {
+                "time": "10-12-2026 07:42:38",
+                "type": "Deposit",
+                "amount": 15000,
+                "balance": 15000
+            },
+            {
+                "time": "10-12-2026 07:42:48",
+                "type": "Withdraw",
+                "amount": 10000,
+                "balance": 5000
+            }
+        ]
+    },
+    "charan": {
+        "pin": "1531",
+        "balance": 5000,
+        "transactions": [
+            {
+                "time": "10-12-2026 09:46:28",
+                "type": "Deposit",
+                "amount": 15000,
+                "balance": 15000
+            },
+            {
+                "time": "10-12-2026 09:46:35",
+                "type": "Withdraw",
+                "amount": 10000,
+                "balance": 5000
+            }
+        ]
+    },
+    "sairam": {
+        "pin": "0258",
+        "balance": 5000,
+        "transactions": [
+            {
+                "time": "10-12-2026 10:00:17",
+                "type": "Deposit",
+                "amount": 20000,
+                "balance": 20000
+            },
+            {
+                "time": "10-12-2026 10:00:26",
+                "type": "Withdraw",
+                "amount": 15000,
+                "balance": 5000
+            }
+        ]
+    }
+}
