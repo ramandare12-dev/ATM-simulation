@@ -105,23 +105,3 @@ No environment variables are required or read by the current application.
 4. Choose **Logout** to return to the welcome menu.
 5. Choose **Exit** from the welcome menu to close the application.
 
-## Team Member Contributions
-
-The supplied source code and low-level design document do not specify individual team members or their contributions. Replace the placeholders below with the actual names and work completed by each contributor before submitting the project.
-
-| Team member | Contribution |
-|---|---|
-| `[Name 1]` | `[Describe the features or tasks personally implemented.]` |
-| `[Name 2]` | `[Describe the features or tasks personally implemented.]` |
-| `[Name 3]` | `[Describe the features or tasks personally implemented.]` |
-
-If this was completed individually, replace the table with:
-
-> **Individual project:** `[Your name]` — Designed and implemented the ATM console application, including account creation, login, balance management, deposits, withdrawals, transaction history, PIN changes, and JSON-based data persistence.
-
-## Notes and Limitations
-
-- This is an educational simulation, not a production banking system.
-- PINs are stored as plain text in the JSON file; do not use real banking credentials.
-- The application has no network access, graphical interface, or database integration.
-- The demo accounts are initialized when the data file does not yet exist. Keep `atm_users.json` in a safe place if you want to preserve account data.
